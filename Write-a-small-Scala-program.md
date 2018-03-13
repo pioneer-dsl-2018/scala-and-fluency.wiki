@@ -97,6 +97,13 @@ Note: no `return` statement. They function's result type is the type of the last
   def greeting(name: String): String = s"Hello, ${name}!"
 ```
 
+Note: Sometimes, you'll see declarations that don't declare a result type:
+
+```scala
+  def greeting(name: String) = s"Hello, ${name}!"
+```
+In some cases, Scala can infer the result type for functions, just like it can infer the types of values and variables. However, in this course, we'll almost always declare the result types of functions. Doing so makes it absolutely clear what the function does, to anyone reading the code.
+
 ```scala
   def display(message: String): Unit = println(message)
 ```
