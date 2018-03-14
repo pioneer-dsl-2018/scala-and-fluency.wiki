@@ -243,4 +243,5 @@ object Program extends App {
   - A function's result type is the type of the last expression in the function's body. 
   - We will prefer to always declare a function's result type, because it makes it easier to understand the code.
   - The `Unit` type is like `void` in Java.
+  - The syntax for string interpolation looks like this: `s"Hello ${name}"`.
 
