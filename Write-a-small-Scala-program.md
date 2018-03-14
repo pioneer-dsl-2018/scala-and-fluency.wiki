@@ -141,7 +141,21 @@ object Program extends App {
 }
 ```
 
+Now we know how to write a program and how to define and call functions. The rest of this page contains some information about a few more helpful Scala features that we'll see this week.
+
 ## String interpolation
+
+**String interpolation** lets us define strings that have placeholders for values. Using string interpolation, we can replace this string:
+```
+"Hello, " + name + "!"
+```
+with this string:
+```
+s"Hello, ${name}!"
+```
+Notice the `s` at the beginning of the string, which tells Scala that the string should be interpolated. The interpolated string lets us refer to `name` inside the string. Scala will replace `${name}` with the value of `name`. 
+
+Use string interpolation to redefine the `printMessage` function like so:
 ```scala
   def printMessage(name: String): Unit = {
     println(s"Hello, ${name}!")
