@@ -6,6 +6,7 @@ In this part of the assignment, you'll start to familiarize yourself with Scala.
   - how to define and use values and variables
   - how to define and call functions
   - some recommended practices for programming in Scala
+  - some justifications for why Scala looks and behaves the way it does
 
 We'll be using [Scastie], an online version of Scala. Here's how to get set up in Scastie:
   1. Go to https://scastie.scala-lang.org/. Close the welcome message, if it's displayed.
@@ -117,21 +118,17 @@ Here's the definition of a function that takes `name` as an argument and prints 
 
 Let's take this function definition piece-by-piece. 
 
-The `def` begins a function definition, and it is followed by the name of the function: `printMessage`. 
+The **`def`** begins a function definition, and it is followed by the name of the function: `printMessage`. 
 
-The parameters come after the function name. Our `printMessage` function has one parameter: `name`, whose type is `String`. In Scala, we _must_ declare the type of each function parameter. If we had left off the type declaration `: String`, we'd get an error.
+The **parameters** come after the function name. Our `printMessage` function has one parameter: `name`, whose type is `String`. In Scala, we _must_ declare the type of each function parameter. If we had left off the type declaration `: String`, we'd get an error.
 
 After the function name and parameters comes the function's **result type**: the type of value that the function returns. Our `printMessage` function's result type is `Unit`, which is like `void` in Java. It means that the function won't give back a value to be used, but instead is called for its **side-effect**: printing a message to the screen. In Scala, we will always declare a function's result type. Technically, we can _sometimes_ omit the result type; however, we will always choose to declare it. We do so for two reasons:
    1. Declaring a function's result type makes it easier for us and other people to read and understand the code. If we omit the result type, then a reader of the code must examine the rest of the function to figure out what kind of value is returned by the function. If we specify the result type, then the reader only has to look at the function declaration.
    2. Sometimes, Scala _requires_ us declare a function's result type. The rules for when we must declare the result type require us to understand a little bit about how Scala infers types, which isn't the focus of this course. 
 
+After the function's result type, we write `=`, followed by the **function's body**: the code block for the function, including the curly braces.
 
-
-   + `def`
-   + parameter types (required)
-   + result type (plus good practice)
-   + `Unit` is like `void`
-   + `=` sign
+Here's what a full program looks like, which declares and calls the `printMessage` function. Type it into Scastie and run it:
 
 ```scala
 object Program extends App {  
