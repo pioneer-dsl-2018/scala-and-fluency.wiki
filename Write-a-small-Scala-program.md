@@ -66,7 +66,7 @@ object Program extends App {
 }
 ```
 
-This code creates a **value** called `name`, initializing it with `"Ben"`, which is a `String`. Notice that we don't need to declare the type of `name`. Scala will infer it (in other words: automatically figure it out). 
+This code creates a **value** called `name`, initializing it with `"Ben"`, which is a `String`. Notice that, unlike in Java, we don't need to declare the type of `name`. Scala will infer it (in other words: automatically figure it out). 
 
 We _can_ declare the type, like so: 
 ```scala
@@ -193,7 +193,13 @@ object Program extends App {
 ```
 
 ## Summary
-  - `object Program extends App` lets us create a Scala program
+  - To create a Scala program, we write 
+    ```
+    object Program extends App {
+      …
+    }
+    ```
+    and put the program's code between the curly braces.
   - We don't need to put a semicolon at the end of a line of Scala code.
-
+  - We won't usually declare the types of `val`s because Scala can infer them.
 
