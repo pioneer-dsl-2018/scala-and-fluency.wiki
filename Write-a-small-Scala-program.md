@@ -87,10 +87,10 @@ object Program extends App {
 ```
 You should get an error that says `reassignment to val`. That's because it's illegal in Scala to assign a new result to a `val`. Once we initialize a `val`, we cannot set it to a new value. 
 
-If we need a name whose value can change, we should use `var`.
+If we need a name whose value can change, we should use `var`...
 
 ### `var`s can be reassigned
-
+In your Scastie program, change `val` to `var`, so the code looks like this:
 ```scala
 object Program extends App {
   var name = "Ben"
@@ -100,6 +100,9 @@ object Program extends App {
   println("Hello, " + name + "!")
 }
 ```
+If you run this code, you'll see that the program compiles and prints two messages to the screen. Unlike `val`s, `var`s can be reassigned: they're like the regular variables that you're familiar with from other programming languages.
+
+### It's a good idea to use `val` instead of `var`
 
 But: functional programming
 
@@ -207,6 +210,7 @@ object Program extends App {
     ```
     and put the program's code between the curly braces.
   - We don't need to put a semicolon at the end of a line of Scala code.
-  - We won't usually declare the types of `val`s because Scala can infer them.
+  - We cannot reassign to a `val`. We can reassign to a `var`.
   - We will prefer `val`s over `var`s because that makes it easier to reason about and understand our programs. We'll use a `var` only when something really needs to change over time.
+  - We won't usually declare the types of `val`s or `var`s because Scala can infer them.
 
