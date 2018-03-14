@@ -256,4 +256,4 @@ Here are some of the important things we learned about Scala from this part of t
   - When a method takes no arguments _and_ it has no side effects, we should call it without parentheses, like so: `message.toUpperCase`.
 
 ## Next steps
-Got to the next step of the assignment, where you'll [[install Scala on your computer|Install-Scala-on-your-computer]], so you can do some more serious Scala programming.
+In the next step of the assignment, where you'll [[install Scala on your computer|Install-Scala-on-your-computer]], so you can do some more serious Scala programming.
