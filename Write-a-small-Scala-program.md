@@ -226,6 +226,7 @@ object Program extends App {
   - We will prefer `val`s over `var`s because that makes it easier to reason about and understand our programs. We'll use a `var` only when something really needs to change over time.
   - We won't usually declare the types of `val`s or `var`s because Scala can infer them.
   - We _must_ declare the types of a function's parameters.
+  - A function's result type is the type of the last expression in the function's body. 
   - We will prefer to always declare a function's result type, because it makes it easier to understand the code.
-  - When the purpose of a function is to perform an action (such as printing to the screen), instead of computing a value (such as the square of a number), then the function's result type should be `Unit`. The `Unit` type is like `void` in Java.
+  - The `Unit` type is like `void` in Java.
 
