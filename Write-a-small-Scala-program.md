@@ -100,18 +100,33 @@ object Program extends App {
   println("Hello, " + name + "!")
 }
 ```
-If you run this code, you'll see that the program compiles and prints two messages to the screen. Unlike `val`s, `var`s can be reassigned: they're like the regular variables that you're familiar with from other programming languages.
+If you run this code, you'll see that the program compiles and prints two messages to the screen. Unlike `val`s, `var`s can be reassigned: they're like the regular variables that you're familiar with from other programming languages. 
 
 ### It's a good idea to use `val` instead of `var`
+In Scala, our default will be to use a `val` instead of a `var`. Doing so makes it easier to reason about and understand our (and other people's) programs. When we use something like `val x = 3` in a block of code, then we know that `x` always refers to `3` in that block of code. When we see `x` in a block of code and we want to know where its value came from, we only have to scan up in the block of code to look for one thing: `val x = …`. If `x` were a `var`, then we'd have to look for `var x = …` _and_ any cases of `x = …`. 
 
-But: functional programming
+You might find it strange at first to think of "variables" that can't be reassigned a new value. But we'll get used to it over time. A key tool to programming in this way is the function: if we want to print different messages with different names, we'll write a function that takes the name as an argument. Let's do that now.
 
 ## Functions
+Here's the definition of a function that takes `name` as an argument and prints a greeting to the screen:
 ```scala
   def printMessage(name: String): Unit = {
     println("Hello, " + name + "!")
   }
 ```
+
+Let's take this function definition piece-by-piece. 
+
+The `def` begins a function definition, and it is followed by the name of the function: `printMessage`. 
+
+The parameters come after the function name. Our `printMessage` function has one parameter: `name`, whose type is `String`. In Scala, we _must_ declare the type of each function parameter. If we had left off the type declaration `: String`, we'd get an error.
+
+After the function name and parameters comes the function's **result type**: the type of value that the function returns. Our `printMessage` function's result type is `Unit`, which is like `void` in Java. It means that the function won't give back a value to be used, but instead is called for its **side-effect**: printing a message to the screen. In Scala, we will always declare a function's result type. Technically, we can _sometimes_ omit the result type; however, we will always choose to declare it. We do so for two reasons:
+   1. Declaring a function's result type makes it easier for us and other people to read and understand the code. If we omit the result type, then a reader of the code must examine the rest of the function to figure out what kind of value is returned by the function. If we specify the result type, then the reader only has to look at the function declaration.
+   2. Sometimes, Scala _requires_ us declare a function's result type. The rules for when we must declare the result type require us to understand a little bit about how Scala infers types, which isn't the focus of this course. 
+
+
+
    + `def`
    + parameter types (required)
    + result type (plus good practice)
