@@ -8,6 +8,10 @@ In this part of the assignment, you'll get the code from GitHub to your own comp
 Use our [assignment workflow] to fork the [repository][repo] for this assignment and checkout a local clone of your fork on your computer.
 
 ## Load the code into IntelliJ
+To load the code into IntelliJ, follow these steps:
+  1. Open IntelliJ
+  1. From the splash screen, select `Import Project`.
+  1. 
 
 ### Directory structure
 
