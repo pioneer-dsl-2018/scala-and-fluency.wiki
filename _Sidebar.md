@@ -1,6 +1,6 @@
 Assignment
 
-  0. [[Introduction / Overview | Home ]]
+  0. [[Overview | Home ]]
   1. [[Introduction to Scala | Introduction-to-Scala]]
   1. [[Install Scala on your computer | Install-Scala-on-your-computer]]
   1. [[Get the files for this assignment | Get-the-files-for-this-assignment]]
