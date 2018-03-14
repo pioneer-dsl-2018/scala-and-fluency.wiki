@@ -46,7 +46,7 @@ public class Program {
 }
 ```
 
-Later in the course, we will explore what an `object` is (spoilers: it's similar to a class) and what `extends` does (spoilers: it has to do with inheritance / subclassing). For now, we'll be content to know that **`object Program extends App` lets us create a Scala program**.
+Later in the course, we will explore what an `object` is (spoilers: it's similar to a class) and what `extends` does (spoilers: it has to do with inheritance / subclassing). For now, we'll be content to know that `object Program extends App` lets us create a Scala program.
 
 The body of our program contains one line of code:
 ```scala
@@ -54,7 +54,7 @@ The body of our program contains one line of code:
 ```
 This code prints the string `Hello world!` to the screen. 
 
-Notice that there is **no semicolon at the end of the line of code**. Unlike Java, we don't need to use semicolons in Scala code.
+Notice that there is no semicolon at the end of the line of code. Unlike Java, we don't need to use semicolons in Scala code.
 
 
 ## Variables
@@ -192,6 +192,7 @@ object Program extends App {
 ```
 
 ## Summary
-
+  - `object Program extends App` lets us create a Scala program
+  - We don't need to put a semicolon at the end of a line of Scala code.
 
 
