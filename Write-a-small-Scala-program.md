@@ -23,7 +23,31 @@ object Program extends App {
 }
 ```
 
-Run: Compiles and runs. Output below.
+Click the `Run` button. Scastie will compile and run your program, and the results will be displayed in the Console (the box at the bottom of the screen):
+![Running HelloWorld on Scastie](https://user-images.githubusercontent.com/2831333/37379370-76522bc4-26f0-11e8-846e-021d36fcbce7.png)
+
+Let's talk about the program...
+
+This code indicates that we're writing a program in Scala:
+```scala
+object Program extends App {
+  …
+}
+```
+
+All of the code for our main program in Scala goes between the curly braces. 
+
+This code is similar to the following Java code:
+```
+public class Program {
+  public static void main(String args[]) {
+     …
+  }
+}
+```
+
+Later in the course, we will explore what an `object` is (spoilers: it's similar to a class) and what `extends` does (spoilers: it has to do with inheritance / subclassing). For now, we'll be content to know that `object Program extends App` lets us create a Scala program.
+
 
 ## Variables
 
@@ -159,6 +183,7 @@ object Program extends App {
 }
 ```
 
+## Summary
 
 
 
