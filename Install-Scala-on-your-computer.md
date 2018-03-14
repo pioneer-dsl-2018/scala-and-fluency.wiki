@@ -26,3 +26,7 @@ To check your Java version on Mac:
 
 #### Downloading IntelliJ
 Be sure to download the (free) **Community** version of IntelliJ. _Note: When your download begins, the website will ask you for your email. You don't need to provide your email._
+
+## Next steps
+Now that you have Scala on your computer, you're ready to 
+[[get the Scala files for this assignment|Get-the-files-for-this-assignment]].
