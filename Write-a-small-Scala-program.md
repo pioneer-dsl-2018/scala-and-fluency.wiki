@@ -7,18 +7,16 @@ In this part of the assignment, you'll start to familiarize yourself with Scala.
   - how to define and call functions
   - some recommended practices for programming in Scala
 
-We'll be using [Scastie], an online version of Scala.
+We'll be using [Scastie], an online version of Scala. Here's how to get set up in Scastie:
+  1. Go to https://scastie.scala-lang.org/. Close the welcome message, if it's displayed.
+  1. Click the `New` button to create a new snippet.
+  1. Make sure we're _not_ in Worksheet Mode: The dot next to the `Worksheet` button should be black. If it's green, click the `Worksheet` button, which should turn the dot black and disable worksheet mode. _(Disabling worksheet mode lets us write full programs, rather than pieces of programs. In our assignments, we'll also be writing full programs, so this is the option we want.)_
 
 ## Hello World
 
 Let's write our first program in Scala! 
-  1. Go to https://scastie.scala-lang.org/
-  1. Close the welcome message.
-  1. Click the `New` button to create a new snippet.
-  1. Click the `Worksheet` button to _disable_ the worksheet. The green dot should change to a black dot.
-     _(Disabling the worksheet lets us write full programs, rather than pieces of programs. In our assignments, we'll also be writing full programs, so this is the option we want.)_
 
-Now, we're ready to write a program. In the editor, type the following code:
+In the Scastie editor, type the following code:
 ```scala
 object Program extends App {
   println("Hello world!")
