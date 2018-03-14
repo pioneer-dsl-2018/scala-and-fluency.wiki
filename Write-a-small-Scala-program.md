@@ -1,12 +1,24 @@
 [Scastie]: https://scastie.scala-lang.org/
 
-## [Scastie]
+## Overview
+In this part of the assignment, you'll start to familiarize yourself with Scala. We'll learn:
+  - what a program looks like 
+  - how to define and use values and variables
+  - how to define and call functions
+  - some recommended practices for programming in Scala
 
+We'll be using [Scastie], an online version of Scala.
+
+## Hello World
+
+Let's write our first program in Scala! 
+  1. Go to https://scastie.scala-lang.org/
   1. Close the welcome message.
   1. Click the `New` button to create a new snippet.
-  1. Click the `Worksheet` button to _disable_ the worksheet. The green dot should change to a black dot. _(More info: Disabling the worksheet lets us write full programs, rather than pieces of programs. In our assignments, we'll also be writing full programs, so this is the option we want.)
+  1. Click the `Worksheet` button to _disable_ the worksheet. The green dot should change to a black dot.
+     _(Disabling the worksheet lets us write full programs, rather than pieces of programs. In our assignments, we'll also be writing full programs, so this is the option we want.)_
 
-## Hello world
+Now, we're ready to write a program. In the editor, type the following code:
 ```scala
 object Program extends App {
   println("Hello world!")
