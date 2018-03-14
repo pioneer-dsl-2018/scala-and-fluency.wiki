@@ -1,4 +1,4 @@
-Steps
+Assignment
 
   0. [[Introduction / Overview | Home ]]
   1. [[Write a small Scala program, online | Write-a-small-Scala-program]]
