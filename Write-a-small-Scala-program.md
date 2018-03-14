@@ -74,7 +74,8 @@ We _can_ declare the type, like so:
 ```
 Most of the time, however, we will let Scala figure out the types of values like `name`. 
 
-
+### Values are immutable
+In Scastie, change your code so that it looks like this, then run the code:
 ```scala
 object Program extends App {
   val name = "Ben"
@@ -84,6 +85,7 @@ object Program extends App {
   println("Hello, " + name + "!")
 }
 ```
+You should get an error that says `reassignment to val`. 
 
 ```scala
 object Program extends App {
