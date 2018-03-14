@@ -8,6 +8,8 @@ In this part of the assignment, you'll start to familiarize yourself with Scala.
   - some recommended practices for programming in Scala
   - some justifications for why Scala looks and behaves the way it does
 
+There's nothing to turn in for this part of the assignment, but what we learn here is necessary for the rest of the assignment.
+
 We'll be using [Scastie], an online version of Scala. Here's how to get set up in Scastie:
   1. Go to https://scastie.scala-lang.org/. Close the welcome message, if it's displayed.
   1. Click the `New` button to create a new snippet.
@@ -167,7 +169,7 @@ Let's define another function, called `greeting`:
     s"Hello, ${name}!"
   }
 ```
-This function takes one parameter, a `String` called `name`, and its result type is a `String`. Notice that **there is no `return` statement in our function.** Instead, the function returns the result of the last thing in the function. In this case, there is only one thing in the function: an interpolated string. 
+This function takes one parameter, a `String` called `name`, and its result type is a `String`. Notice that **there is no `return` statement in our function.** Scala functions don't generally use `return`. Instead, the function returns the result of the last thing in the function. In the `greeting` function, there is only one thing in the function: an interpolated string. 
 
 When a function's body has only one line, we can omit the curly braces, like so:
 ```scala
@@ -183,40 +185,43 @@ Technically, Scala functions can _sometimes_ omit the result type; however, _we_
    1. Declaring a function's result type makes it easier for us and other people to read and understand the code. If we omit the result type, then a reader of the code must examine the rest of the function to figure out what kind of value is returned by the function. If we specify the result type, then the reader only has to look at the function declaration.
    2. Sometimes, Scala _requires_ us to declare a function's result type. To understand when and why we're required to declare the result type, we have to understand a little bit about how Scala infers types, which isn't the focus of this course. 
 
+Let's define another function:
 ```scala
   def display(message: String): Unit = println(message)
 ```
-
-_Discussion about giving a different name to `println`_
-
-```scala
-object Program extends App {
-
-  def greeting(name: String): String = s"Hello, ${name}!"
-  
-  def display(message: String): Unit = println(message)
-    
-  display(greeting("Ben"))
-  display(greeting("Benjamin"))
-}
+Notice that this definition is essentially just a way for us to provide another name for `println`. It might seem strange to do so at first, but there can be a good reason for renaming `println`. In DSLs, names matter, and we want our DSL to define names that make sense to the users of our language and makes it easier for the users to read and write programs in the DSL. For example, compare the following two lines of code:
 ```
-
-```scala
-  def yell(message: String): String = message.toUpperCase()
+println(greeting("Ben"))
+display(greeting("Ben"))
 ```
+Both lines compose two functions. But the second line is probably more readable, especially to programmers who aren't familiar with other programming languages that have `println` (such as Java).
 
-[String methods](https://www.scala-lang.org/api/current/scala/collection/immutable/StringOps.html)
+#### Calling `String` methods
 
+Scala's `String`s (like strings in most programming languages) have 
+[methods](https://www.scala-lang.org/api/current/scala/collection/immutable/StringOps.html)
+that let us perform interesting operations on strings. Here's an example:
+```
+"Hello".toUpperCase()
+```
+This expression calls the `toUpperCase` method on `"Hello"`, which yields `"HELLO"`. 
+
+Scala also lets us call the method _without_ the parentheses, like so:
+```
+"Hello".toUpperCase
+```
+It's considered [good Scala style](https://docs.scala-lang.org/style/method-invocation.html#arity-0)
+to omit the parenthesis from a method call, whenever that method has no side effects (such as printing to the screen). 
+
+Let's use the `toUpperCase` method to define one more function:
 ```scala
   def yell(message: String): String = message.toUpperCase
 ```
 
-[Best practices](https://docs.scala-lang.org/style/method-invocation.html#arity-0)
-
 ## Full program
+Now, lets put all the function definitions together into a program:
 ```scala
 object Program extends App {
-
   def greeting(name: String): String = s"Hello, ${name}!"
   
   def yell(message: String): String = message.toUpperCase
@@ -225,10 +230,13 @@ object Program extends App {
     
   display(greeting("Ben"))
   display(yell(greeting("Benjamin")))
+  display(greeting(yell("Benji")))
 }
 ```
+Notice how the `greeting` and `yell` functions both take and result in a `String`, which make them composable. The composition, combined with the readable function names create a very small, fluent library!
 
 ## Summary
+Here are some of the important things we learned about Scala from this part of the assignment:
   - To create a Scala program, we write 
     ```
     object Program extends App {
@@ -245,5 +253,5 @@ object Program extends App {
   - We will prefer to always declare a function's result type, because it makes it easier to understand the code.
   - The `Unit` type is like `void` in Java.
   - The syntax for string interpolation looks like this: `s"Hello ${name}"`.
-  - 
+  - When a method takes no arguments _and_ it has no side effects, we should call it without parentheses, like so: `message.toUpperCase`.
 
