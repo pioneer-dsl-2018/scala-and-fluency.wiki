@@ -124,7 +124,7 @@ The **parameters** come after the function name. Our `printMessage` function has
 
 After the function name and parameters comes the function's **result type**: the type of value that the function returns. Our `printMessage` function's result type is `Unit`, which is like `void` in Java. It means that the function won't give back a value to be used, but instead is called for its **side-effect**: printing a message to the screen. In Scala, we will always declare a function's result type. Technically, we can _sometimes_ omit the result type; however, we will always choose to declare it. We do so for two reasons:
    1. Declaring a function's result type makes it easier for us and other people to read and understand the code. If we omit the result type, then a reader of the code must examine the rest of the function to figure out what kind of value is returned by the function. If we specify the result type, then the reader only has to look at the function declaration.
-   2. Sometimes, Scala _requires_ us declare a function's result type. The rules for when we must declare the result type require us to understand a little bit about how Scala infers types, which isn't the focus of this course. 
+   2. Sometimes, Scala _requires_ us to declare a function's result type. To understand when and why we're required to declare the result type, we have to understand a little bit about how Scala infers types, which isn't the focus of this course. 
 
 After the function's result type, we write `=`, followed by the **function's body**: the code block for the function, including the curly braces.
 
@@ -225,4 +225,7 @@ object Program extends App {
   - We cannot reassign to a `val`. We can reassign to a `var`.
   - We will prefer `val`s over `var`s because that makes it easier to reason about and understand our programs. We'll use a `var` only when something really needs to change over time.
   - We won't usually declare the types of `val`s or `var`s because Scala can infer them.
+  - We _must_ declare the types of a function's parameters.
+  - We will prefer to always declare a function's result type, because it makes it easier to understand the code.
+  - When the purpose of a function is to perform an action (such as printing to the screen), instead of computing a value (such as the square of a number), then the function's result type should be `Unit`. The `Unit` type is like `void` in Java.
 
