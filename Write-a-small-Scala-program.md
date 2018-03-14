@@ -163,13 +163,14 @@ Use string interpolation to redefine the `printMessage` function like so:
 ```
 
 ## Composing functions
+Let's define another function, called `greeting`:
 ```scala
   def greeting(name: String): String = {
     s"Hello, ${name}!"
   }
 ```
+This function takes one parameter, a `String` called `name`, and its result type is a `String`. Notice that **there is no `return` statement in our function.** Instead, the function returns the result of the last thing in the function. In this case, there is only one thing in the function: an interpolated string. 
 
-Note: no `return` statement. They function's result type is the type of the last expression in the function. 
 
 ```scala
   def greeting(name: String): String = s"Hello, ${name}!"
@@ -240,8 +241,9 @@ object Program extends App {
   - We will prefer `val`s over `var`s because that makes it easier to reason about and understand our programs. We'll use a `var` only when something really needs to change over time.
   - We won't usually declare the types of `val`s or `var`s because Scala can infer them.
   - We _must_ declare the types of a function's parameters.
-  - A function's result type is the type of the last expression in the function's body. 
+  - Scala functions don't generally have `return` statements. Instead, a function returns the last thing in the function's body, and the function's result type is the type of that expression.
   - We will prefer to always declare a function's result type, because it makes it easier to understand the code.
   - The `Unit` type is like `void` in Java.
   - The syntax for string interpolation looks like this: `s"Hello ${name}"`.
+  - 
 
