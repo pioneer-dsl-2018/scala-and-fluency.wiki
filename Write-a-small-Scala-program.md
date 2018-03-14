@@ -57,8 +57,8 @@ This code prints the string `Hello world!` to the screen.
 Notice that there is no semicolon at the end of the line of code. Unlike Java, we don't need to use semicolons in Scala code.
 
 
-## Variables
-
+## Values and variables
+In Scastie, modify your program so that it looks like this (you can use your own name 😃):
 ```scala
 object Program extends App {
   val name = "Ben"
@@ -66,13 +66,14 @@ object Program extends App {
 }
 ```
 
+This code creates a **value** called `name`, initializing it with `"Ben"`, which is a `String`. Notice that we don't need to declare the type of `name`. Scala will infer it (in other words: automatically figure it out). 
+
+We _can_ declare the type, like so: 
 ```scala
-object Program extends App {
   val name: String = "Ben"
-  println("Hello, " + name + "!")
-}
 ```
-_Type declaration_
+Most of the time, however, we will let Scala figure out the types of values like `name`. 
+
 
 ```scala
 object Program extends App {
