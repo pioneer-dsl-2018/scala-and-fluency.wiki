@@ -72,9 +72,9 @@ We _can_ declare the type, like so:
 ```scala
   val name: String = "Ben"
 ```
-Most of the time, however, we will let Scala figure out the types of values like `name`. 
+Most of the time, however, we will let Scala figure out the types of `val`s.
 
-### Values are immutable
+### `val`s cannot be reassigned
 In Scastie, change your code so that it looks like this, then run the code:
 ```scala
 object Program extends App {
@@ -85,7 +85,11 @@ object Program extends App {
   println("Hello, " + name + "!")
 }
 ```
-You should get an error that says `reassignment to val`. 
+You should get an error that says `reassignment to val`. That's because it's illegal in Scala to assign a new result to a `val`. Once we initialize a `val`, we cannot set it to a new value. 
+
+If we need a name whose value can change, we should use `var`.
+
+### `var`s can be reassigned
 
 ```scala
 object Program extends App {
@@ -204,4 +208,5 @@ object Program extends App {
     and put the program's code between the curly braces.
   - We don't need to put a semicolon at the end of a line of Scala code.
   - We won't usually declare the types of `val`s because Scala can infer them.
+  - We will prefer `val`s over `var`s because that makes it easier to reason about and understand our programs. We'll use a `var` only when something really needs to change over time.
 
