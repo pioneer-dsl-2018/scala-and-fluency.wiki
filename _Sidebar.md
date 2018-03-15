@@ -7,4 +7,4 @@ Assignment
   1. [[Implement and test a few Scala functions | Implement-and-test-a-few-Scala-functions]]
   1. [[Create a program that uses your functions | Create-a-program-that-uses-your-functions]]
   1. [[Add fluency to the Picture library | Add-fluency-to-the-Picture-library]]
-  1. [[Submit and peer-review | Submit-and-review]]
+  1. [[Peer-review and discussion questions | Peer-review-and-discussion-questions]]
