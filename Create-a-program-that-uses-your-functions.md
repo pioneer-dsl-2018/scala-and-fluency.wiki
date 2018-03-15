@@ -1,23 +1,35 @@
-Right-click on `practice` folder and select `New File`. For the filename, use `PracticeProgram.scala`. 
+## Overview
+In this part of the assignment, you'll write a small program that uses one or more of the functions you wrote in the previous part of the assignment.
 
-_IntelliJ may ask if you want to add the file to Git. Select yes. If IntelliJ doesn't ask you to add the file, then you can add it with Sourcetree._
+The goal of this part of the assignment is to learn about Scala's support for **modularity**: The ability to separate code into different pieces that can be reused across programs.
 
+## Write a new program
+Let's write a program that uses the functions you wrote in the previous part of the assignment.
+
+In IntelliJ, right-click on the `practice` folder and select `New File`. For the filename, use `PracticeProgram.scala`. _(IntelliJ may ask if you want to add the file to Git. Select yes. If IntelliJ doesn't ask you to add the file, then you can add it with Sourcetree.)_
+
+For the contents of the file, write a basic program called `PracticeProgram`. Something like this:
 ```scala
 package pioneer.practice
 
 object PracticeProgram extends App {
   println("hello")
 }
-
 ```
 
-Run the program
+The first line declares the program to be in the `pioneer.practice` package (the same package as the code you wrote in the previous part). The rest of the program should look familiar to you.
 
+Run the program, just to make sure it works.
+
+## Call your `square` function from your program
+
+Change the body of your program to the following:
 ```scala
-  println(s"The square of 2 is ${square(2)}.")
+  val result = square(2)
+  println(s"The square of 2 is ${result}.")
 ```
 
-Error
+If you run the program, you should get an error that says `not found: value square`. That's because Scala doesn't know about the `square` function. If we want to use it, we need to `import` it, like so:
 
 ```scala
 package pioneer.practice
@@ -25,16 +37,18 @@ package pioneer.practice
 import Practice.square
 
 object PracticeProgram extends App {
-  println(s"The square of 2 is ${square(2)}.")
+  val result = square(2)
+  println(s"The square of 2 is ${result}.")
 }
 ```
 
-Talk about import: import the `square` function from the `Practice` object.
+The line `import Practice.square` tells Scala to look for the `square` function in the `Practice` object. After the `import`, we're free to use `square` in the program. If you run the program now, it will succeed.
 
-http://docs.scala-lang.org/tour/packages-and-imports.html#imports
+Scala's `import` feature is powerful and useful. (If you're familiar with `import`s in Python, Scala's is similar. It's a bit more powerful than `import`s in Java.) Check out some [examples](http://docs.scala-lang.org/tour/packages-and-imports.html#imports) of this feature for yourself. Play around with importing different functions from the `Practice` object and calling them in your program.
 
-Play around
+## A more general program
 
+Let's make the program a bit more general: it will ask the user of the program to enter a number, then print the square of that number:
 ```scala
 package pioneer.practice
 
@@ -43,10 +57,14 @@ import Practice.square
 object PracticeProgram extends App {
   print("Enter a number: ")
   val inputNumber = scala.io.StdIn.readInt()
-  println(s"The square of ${inputNumber} is ${square(inputNumber)}.")
+  val result = square(inputNumber)
+  println(s"The square of ${inputNumber} is ${result}.")
 }
 ```
 
-To enter a number, click in the Console at the bottom of IntelliJ, type in a number, and press `Return`.
+When you run this program, you can enter a number by clicking in the Console at the bottom of IntelliJ, typing in a number, and pressing `Return`.
 
-Play around, submit something interesting.
+Congratulations! You've written an interactive program that uses some (well-tested) code you've written!
+
+## Next steps
+In the next part of the assignment, we'll [[modify the `Picture` library|Add-fluency-to-the-Picture-library]] to make it more fluent.
