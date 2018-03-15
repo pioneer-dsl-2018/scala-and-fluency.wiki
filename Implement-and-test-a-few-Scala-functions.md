@@ -19,7 +19,15 @@ The code you'll be working on is in the `src` folder of your repository. The str
         - `pioneer` a folder that contains tests for the pioneer package
           - `practice` a folder that contains tests for this part of the assignment
 
-1. Run tests
+## Implement and test the functions in the `pioneer.practice` package
+Remember all the tests that failed when you ran them in the previous part of the assignment? Let's start making some of them work!
+
+### `square`
+
+In IntelliJ, open the file `src > main > scala > pioneer > practice > Practice.scala`. In that file, you'll notice that there is an incorrect definition of a function called `square`. Implement the function correctly. 
+
+When you're done implementing `sqaure`, navigate to `src > test > scala > pioneer > practice > PracticeTests.scala`. This file contains the tests for the functions in `Practice.scala`. Right-click on the file name in the explorer on the left-hand side of IntelliJ. 
+
 1. Implement `square`
 1. Implement `repeat`
 1. `sleepIn`
