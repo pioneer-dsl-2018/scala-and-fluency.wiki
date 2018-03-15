@@ -1,4 +1,4 @@
-[Pulls][/pulls]
+[Pulls]: https://github.com/pioneer-dsl-2018/scala-and-fluency/pulls
 
 ## Peer review
 
