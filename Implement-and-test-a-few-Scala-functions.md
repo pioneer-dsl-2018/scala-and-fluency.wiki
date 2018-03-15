@@ -45,4 +45,4 @@ After you've written tests, implement `sleepIn`. Then, re-run the tests! When im
 ## 
 
 ## Next steps
-Next, we'll [[write a simple program|https://github.com/pioneer-dsl-2018/scala-and-fluency/wiki/Create-a-program-that-uses-your-functions]] that uses the functions you just wrote.
+Next, we'll [[write a simple program|Create-a-program-that-uses-your-functions]] that uses the functions you just wrote.
