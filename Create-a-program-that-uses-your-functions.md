@@ -67,4 +67,4 @@ When you run this program, you can enter a number by clicking in the Console at 
 Congratulations! You've written an interactive program that uses some (well-tested) code you've written!
 
 ## Next steps
-In the next part of the assignment, we'll [[modify the `Picture` library|Add-fluency-to-the-Picture-library]] to make it more fluent.
+In the next part of the assignment, we'll [[modify the Picture library | Add-fluency-to-the-Picture-library]] to make it more fluent.
