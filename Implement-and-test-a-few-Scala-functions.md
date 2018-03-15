@@ -41,3 +41,8 @@ We'll start by understanding the problem. Visit http://codingbat.com/prob/p18786
 Once you understand the problem, write an empty implementation in `Practice.scala`: something that always returns false. Then, write some tests in `PracticeTests.scala`. To write the tests, you can look at the other tests in the file and copy/paste/modify them to make new tests. You can also read the documentation for the testing library, which is called [ScalaTest](http://www.scalatest.org/). Make sure your tests are cover all possible inputs and outputs to `sleepIn`.
 
 After you've written tests, implement `sleepIn`. Then, re-run the tests! When implementing `sleepIn`, you might want to look at some of Scala's features such as [logical operators](https://www.tutorialspoint.com/scala/scala_logical_operators.htm).
+
+## 
+
+## Next steps
+Next, we'll [[write a simple program|https://github.com/pioneer-dsl-2018/scala-and-fluency/wiki/Create-a-program-that-uses-your-functions]] that uses the functions you just wrote.
