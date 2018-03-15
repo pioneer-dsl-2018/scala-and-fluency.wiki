@@ -11,3 +11,6 @@ Because there are several steps in this assignment, I've spilt each step into it
   1. [[Peer-review and discussion questions | Peer-review-and-discussion-questions]]
 
 _Each step is also linked on the right side of each page ⇒_
+
+## Next steps
+Get started on the assignment by [[learning some Scala|Introduction-to-Scala]]!
