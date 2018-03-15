@@ -2,24 +2,24 @@ Right-click on `practice` folder and select `New File`. For the filename, use `P
 
 _IntelliJ may ask if you want to add the file to Git. Select yes. If IntelliJ doesn't ask you to add the file, then you can add it with Sourcetree._
 
-```
+```scala
 package pioneer.practice
 
 object PracticeProgram extends App {
   println("hello")
 }
 
-``
+```
 
 Run the program
 
-```
+```scala
   println(s"The square of 2 is ${square(2)}.")
 ```
 
 Error
 
-```
+```scala
 package pioneer.practice
 
 import Practice.square
@@ -35,7 +35,7 @@ http://docs.scala-lang.org/tour/packages-and-imports.html#imports
 
 Play around
 
-```
+```scala
 package pioneer.practice
 
 import Practice.square
