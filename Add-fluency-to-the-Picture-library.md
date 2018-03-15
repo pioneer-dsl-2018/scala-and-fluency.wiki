@@ -15,10 +15,13 @@ Here are a few comments:
   - Don't commit any new images to your repository. 
 
 ## Reflection questions
-Goal: make it easier to compose without loading / save each time. Is there anything that is still annoying or that you don't like about this change? Is there anything you'd like to do with images that the current library won't let you? (Apart from adding new filters that are like the ones we already have.)
+Once you've finished your changes, answer the question in the `reflection.md` file, which came with your repository.
 
-## Bonus
-   - Implement another filter
-      - https://www.cs.umb.edu/~jreyes/csit114-fall-2007/project4/filters.html (focus on the pseudocode algorithms)
-        - https://www.cs.umb.edu/~jreyes/csit114-fall-2007/project4/filters.html#solarize
-   - Refactor code
+## Next steps
+You've finished with this part of the assignment. Remember to [[submit a pull request and do a peer review|Submit-and-review]].
+
+## Exploring further
+If you feel like exploring some more, here are some ideas. These things are completely optional (and not worth points); but they give you jumping-off points if you're interested in going a little deeper into the assignment:
+   - Implement another operation in the `Picture` library. You might take a look at the algorithms described [here](https://www.cs.umb.edu/~jreyes/csit114-fall-2007/project4/filters.html). The [solarize](https://www.cs.umb.edu/~jreyes/csit114-fall-2007/project4/filters.html#solarize) might be easiest to write, given the code we already have.
+   - Write tests for the `Picture` library. You might have to think carefully about how to test the operations provided in the library.
+   - The `Picture` library has a lot of code that is repeated, with minor changes. When a program contains lots of repeated code, it's good programming practice to **refactor** it, to reduce code duplication. One way to do so is to replace the repeated code with a function call. The body of _that_ function contains much of the duplicated code.
