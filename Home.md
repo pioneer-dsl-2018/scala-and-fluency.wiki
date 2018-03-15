@@ -9,3 +9,5 @@ Because there are several steps in this assignment, I've spilt each step into it
   1. [[Create a program that uses your functions | Create-a-program-that-uses-your-functions]]
   1. [[Add fluency to the Picture library | Add-fluency-to-the-Picture-library]]
   1. [[Peer-review and discussion questions | Peer-review-and-discussion-questions]]
+
+_Each step is also linked on the right side of each page ⇒_
