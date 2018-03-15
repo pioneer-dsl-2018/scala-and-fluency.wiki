@@ -48,3 +48,5 @@ object PracticeProgram extends App {
 ```
 
 To enter a number, click in the Console at the bottom of IntelliJ, type in a number, and press `Return`.
+
+Play around, submit something interesting.
