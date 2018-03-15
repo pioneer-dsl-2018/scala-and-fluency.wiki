@@ -26,10 +26,18 @@ Remember all the tests that failed when you ran them in the previous part of the
 
 In IntelliJ, open the file `src > main > scala > pioneer > practice > Practice.scala`. In that file, you'll notice that there is an incorrect definition of a function called `square`. Implement the function correctly. 
 
-When you're done implementing `sqaure`, navigate to `src > test > scala > pioneer > practice > PracticeTests.scala`. This file contains the tests for the functions in `Practice.scala`. Right-click on the file name in the explorer on the left-hand side of IntelliJ. 
+When you're done implementing `sqaure`, navigate to `src > test > scala > pioneer > practice > PracticeTests.scala`. This file contains the tests for the functions in `Practice.scala`. Right-click on the file name in the explorer on the left-hand side of IntelliJ. Select `Run 'PracticeTests'`. If your implementation of `square` is correct, then only 2 of the 9 tests should now be failing. 
 
-1. Implement `square`
-1. Implement `repeat`
-1. `sleepIn`
-   - tests
-   - implementation
+_Now is a good time to commit and push to GitHub. Each time you finish a small piece of the assignment, you should commit and push, so that your work gets saved somewhere other than your computer._
+
+### `repeat`
+Implement the `repeat` function and re-run the tests. If `repeat` is implemented correctly, then all the tests should pass.
+
+### `sleepIn`
+In this part of the assignment, you'll write tests _and_ implement a function. 
+
+We'll start by understanding the problem. Visit http://codingbat.com/prob/p187868 and read the description. 
+
+Once you understand the problem, write an empty implementation in `Practice.scala`: something that always returns false. Then, write some tests in `PracticeTests.scala`. To write the tests, you can look at the other tests in the file and copy/paste/modify them to make new tests. You can also read the documentation for the testing library, which is called [ScalaTest](http://www.scalatest.org/). Make sure your tests are cover all possible inputs and outputs to `sleepIn`.
+
+After you've written tests, implement `sleepIn`. Then, re-run the tests!
