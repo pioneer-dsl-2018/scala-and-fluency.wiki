@@ -127,7 +127,7 @@ Let's take this function definition piece-by-piece.
 
 The **`def`** begins a function definition, and it is followed by the name of the function, which is `printMessage`. 
 
-The **parameters** come after the function name. Our `printMessage` function has one parameter: `name`, whose type is `String`. In Scala, we _must_ declare the type of each function parameter. If we had left off the type declaration `: String`, we'd get an error.
+The **parameters** come after the function name. Our `printMessage` function has one parameter: `name`, whose type is `String`. In Scala, we _must_ declare the type of each parameter. If we had left off the type declaration `: String`, we'd get an error.
 
 After the function name and parameters comes the function's **result type**: the type of value that the function returns. Our `printMessage` function's result type is `Unit`, which is like `void` in Java. It means that the function won't give back a value to be used, but instead is called for its **side-effect**: printing a message to the screen. In Scala, we will always declare a function's result type. 
 
