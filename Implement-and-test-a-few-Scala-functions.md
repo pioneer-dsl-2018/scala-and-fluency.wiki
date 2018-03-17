@@ -15,7 +15,7 @@ The code you'll be working on is in the `src` folder of your repository. The str
           - `pictures` a package that contains our image-manipulation code. You'll be modifying this code in a later part of the assignment.
           - `practice` a package that contains the code you'll be modifying in this part of the assignment.
     - `test` the folder that contains files to test our application
-      - `scala` the folder that contains all the code for our application
+      - `scala`
         - `pioneer` a folder that contains tests for the pioneer package
           - `practice` a folder that contains tests for this part of the assignment
 
