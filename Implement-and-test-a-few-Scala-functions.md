@@ -7,7 +7,7 @@ In this part of the assignment, we'll get used to writing and testing Scala code
 ## Code structure
 The code you'll be working on is in the `src` folder of your repository. The structure of this folder is important, so we should take a few moments to understand it:
 
-  - `src` the folder that contains all the files for our application
+  - `src` 
     - `main` the folder that contains our application files
       - `resources` a folder that contains non-code resources (for example, images) for our application
       - `scala` the folder that contains all the code for our application
