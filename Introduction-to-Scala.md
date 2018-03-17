@@ -241,7 +241,7 @@ object Program extends App {
   display(greeting(yell("Benji")))
 }
 ```
-Notice how the `greeting` and `yell` functions both take and result in a `String`, which make them composable. The composition, combined with the readable function names create a very small, fluent library!
+Notice how the `greeting` and `yell` functions both take a `String` and result in a `String`, which make them composable. The composition, combined with the readable function names create a very small, fluent library!
 
 ## Summary
 Here are some of the important things we learned about Scala from this part of the assignment:
