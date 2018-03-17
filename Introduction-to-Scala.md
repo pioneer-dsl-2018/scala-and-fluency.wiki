@@ -206,8 +206,8 @@ Both lines compose two functions. But the second line is probably more readable,
 #### Calling `String` methods
 
 Scala's `String`s (like strings in most programming languages) have 
-[methods](https://www.scala-lang.org/api/current/scala/collection/immutable/StringOps.html)
-that let us perform interesting operations on strings. Here's an example:
+methods
+that let us perform [interesting operations]((https://www.scala-lang.org/api/current/scala/collection/immutable/StringOps.html)) on strings. Here's an example:
 ```
 "Hello".toUpperCase()
 ```
