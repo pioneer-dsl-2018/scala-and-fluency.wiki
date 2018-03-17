@@ -69,7 +69,7 @@ object Program extends App {
 }
 ```
 
-This code creates a **value** called `name`, initializing it with `"Ben"`, which is a `String`. Notice that, unlike in Java, we don't need to declare the type of `name`. Scala will **infer** it (in other words: Scala will automatically figure it out). 
+This code creates a **value** called `name` and initializes it with `"Ben"`, which is a `String`. Notice that, unlike in Java, we don't need to declare the type of `name`. Scala will **infer** it (in other words: Scala will automatically figure it out). 
 
 If we _want_ to declare the type, we can do so like this:
 ```scala
