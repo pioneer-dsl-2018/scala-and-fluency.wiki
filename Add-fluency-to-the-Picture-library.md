@@ -25,6 +25,6 @@ You've finished with this part of the assignment. Remember to **[submit a pull r
 
 ## Exploring further
 If you feel like exploring some more, here are some ideas. These things are completely optional (and not worth points); but they give you jumping-off points if you're interested in going a little deeper into the assignment:
-   - Implement another operation in the `Picture` library. You might take a look at the algorithms described [here](https://www.cs.umb.edu/~jreyes/csit114-fall-2007/project4/filters.html). The [solarize](https://www.cs.umb.edu/~jreyes/csit114-fall-2007/project4/filters.html#solarize) might be easiest to write, given the code we already have.
+   - Implement another operation in the `Picture` library. You might take a look at the algorithms described [here](https://www.cs.umb.edu/~jreyes/csit114-fall-2007/project4/filters.html). [Solarize](https://www.cs.umb.edu/~jreyes/csit114-fall-2007/project4/filters.html#solarize) might be easiest to write, given the code we already have.
    - Write tests for the `Picture` library. You might have to think carefully about how to test the operations provided in the library.
    - The `Picture` library has a lot of code that is repeated, with minor changes. When a program contains lots of repeated code, it's good programming practice to **refactor** it, to reduce code duplication. One way to do so is to replace the repeated code with a function call. The body of _that_ function contains much of the duplicated code.
