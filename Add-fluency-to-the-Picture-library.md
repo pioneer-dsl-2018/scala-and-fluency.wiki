@@ -15,6 +15,7 @@ Here are a few comments / hints:
   - Feel free to change the names of the operations, if you feel like they aren't clear or consistent.
   - To follow the design we talked about in class, most of the operations should take one argument whose type is `BufferedImage` and return a value whose type is `BufferedImage`.
   - You probably won't need to change much inside each function. In particular, you shouldn't need to change the parts of the function that perform the pixel-by-pixel operations.
+  - Remember that a Scala function returns the result of the last statement in the function's body.
   - Don't commit any new images to your repository. 
 
 ## Reflection questions
