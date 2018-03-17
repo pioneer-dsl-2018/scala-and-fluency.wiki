@@ -31,7 +31,7 @@ The code for this assignment (and for all Scala assignments) contains several fo
 
 ## Make sure the code is loaded properly
 Let's double-check that your code is loaded and that IntelliJ is properly configured for Scala. We'll do so by running some tests that I've included with this project. To run the tests:
-   1. Expand the `src` folder, then keep expanding the following folders: `test` > `scala` > `pioneer` > `practice`.
+   1. Expand the `src` folder, then keep expanding the following folders: `test` > `scala` > `pioneer.practice`.
    1. Inside this folder, you should see the file `PracticeTests`. Right-click on the file and select `Run 'Practice Tests'`. 
    1. IntelliJ will compile the code, which may take awhile. Once the code is compiled, IntelliJ will run the tests and display the results in the bottom pane. 
    1. If IntelliJ says that 9 tests ran and 8 tests failed, then everything is working as expected! (The failing tests are because we haven't written any code yet.) If you're not able to run the tests, post a message on [Schoology], with as much descriptive detail as you can (e.g., the steps you took, what happened, any error messages, screen shots, etc.).
