@@ -3,7 +3,7 @@ In this part of the assignment, you'll install Scala on your computer.
 
 For this course, I recommend that you install Scala via IntelliJ. You're not required to install Scala this way—feel free to use an alternative that you like better. However, the instructions and examples in this course will use IntelliJ.
 
-There's nothing to turn in for this part of the assignment; but you'll want to have Scala on your computer 
+There's nothing to turn in for this part of the assignment; but you'll want to have Scala on your computer for the rest of this assignment (and future assignments).
 
 ## Installing Scala
 
