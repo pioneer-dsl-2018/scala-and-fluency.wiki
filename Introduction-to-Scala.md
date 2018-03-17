@@ -125,7 +125,7 @@ Here's the definition of a function that takes `name` as an argument and prints 
 
 Let's take this function definition piece-by-piece. 
 
-The **`def`** begins a function definition, and it is followed by the name of the function: `printMessage`. 
+The **`def`** begins a function definition, and it is followed by the name of the function, which is `printMessage`. 
 
 The **parameters** come after the function name. Our `printMessage` function has one parameter: `name`, whose type is `String`. In Scala, we _must_ declare the type of each function parameter. If we had left off the type declaration `: String`, we'd get an error.
 
