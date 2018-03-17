@@ -176,7 +176,7 @@ Let's define another function, called `greeting`:
     s"Hello, ${name}!"
   }
 ```
-This function takes one parameter, a `String` called `name`, and its result type is a `String`. Notice that **there is no `return` statement in our function.** Scala functions don't generally use `return`. Instead, the function returns the result of the last thing in the function. In the `greeting` function, there is only one thing in the function: an interpolated string. 
+This function takes one parameter, a `String` called `name`, and its result type is a `String`. Notice that **there is no `return` statement in our function.** Scala functions don't generally use `return`. Instead, the function returns the result of the last thing in the function. In the `greeting` function, there is only one thing: an interpolated string. 
 
 When a function's body has only one line, we can omit the curly braces, like so:
 ```scala
