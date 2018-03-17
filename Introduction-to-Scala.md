@@ -74,13 +74,13 @@ This code creates a **value** called `name` and initializes it with `"Ben"`, whi
 ### For Java programmers 
 Python programmers, you can ignore this part about types :). 
 
-Notice that, unlike in Java, we don't need to declare the type of `name`. Scala will **infer** it (in other words: Scala will automatically figure it out). 
+Java programmers, notice that, we don't need to declare the type of `name`. Scala will **infer** it (in other words: Scala will automatically figure it out). 
 
 If we _want_ to declare the type, we can do so like this:
 ```scala
   val name: String = "Ben"
 ```
-Most of the time, however, we will let Scala figure out the types of `val`s.
+**Most of the time, however, we will let Scala figure out the types of `val`s.**
 
 ### `val`s cannot be reassigned
 In Scastie, change your code so that it looks like this, then run the code:
