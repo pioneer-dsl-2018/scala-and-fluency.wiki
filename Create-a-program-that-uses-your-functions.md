@@ -44,7 +44,7 @@ object PracticeProgram extends App {
 
 The line `import Practice.square` tells Scala to look for the `square` function in the `Practice` object. After the `import`, we're free to use `square` in the program. If you run the program now, it will succeed.
 
-Scala's `import` feature is powerful and useful. (If you're familiar with `import`s in Python, Scala's is similar. It's a bit more powerful than `import`s in Java.) Check out some [examples](http://docs.scala-lang.org/tour/packages-and-imports.html#imports) of this feature for yourself. Play around with importing different functions from the `Practice` object and calling them in your program.
+Scala's `import` feature is powerful and useful. (If you're familiar with `import`s in Python, Scala's is similar; and it's a bit more powerful than `import`s in Java.) Check out some [examples](http://docs.scala-lang.org/tour/packages-and-imports.html#imports) of this feature for yourself. Play around with importing different functions from the `Practice` object and calling them in your program.
 
 ## A more general program
 
