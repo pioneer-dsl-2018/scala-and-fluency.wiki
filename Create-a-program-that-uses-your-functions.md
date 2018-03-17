@@ -6,7 +6,7 @@ The goal of this part of the assignment is to learn about Scala's support for **
 ## Write a new program
 Let's write a program that uses the functions you wrote in the previous part of the assignment.
 
-In IntelliJ, right-click on the `practice` folder and select `New File`. For the filename, use `PracticeProgram.scala`. _(IntelliJ may ask if you want to add the file to Git. Select yes. If IntelliJ doesn't ask you to add the file, then you should add it manually with Sourcetree or whichever git program you use.)_
+In IntelliJ, right-click on the `src` > `main` > `scala` > practice` folder and select `New File`. For the filename, use `PracticeProgram.scala`. _(IntelliJ may ask if you want to add the file to Git. Select yes. If IntelliJ doesn't ask you to add the file, then you should add it manually with Sourcetree or whichever git program you use.)_
 
 For the contents of the file, write a basic program called `PracticeProgram`. Something like this:
 ```scala
