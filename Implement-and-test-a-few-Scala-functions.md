@@ -38,7 +38,9 @@ In this part of the assignment, you'll write tests _and_ implement a function.
 
 We'll start by understanding the problem. Visit http://codingbat.com/prob/p187868 and read the description. 
 
-Once you understand the problem, write an empty implementation in `Practice.scala`: something that always returns false. Then, write some tests in `PracticeTests.scala`. To write the tests, you can look at the other tests in the file and copy/paste/modify them to make new tests. You can also read the documentation for the testing library, which is called [ScalaTest](http://www.scalatest.org/). Make sure your tests cover all possible inputs and outputs to `sleepIn`.
+Once you understand the problem, write an empty implementation in `Practice.scala`: something that always returns false. To declare the function, it might help to look up the name of some of Scala's [data types](https://www.tutorialspoint.com/scala/scala_data_types.htm).
+
+Once you have an empty (and incorrect) implementation of `sleepIn`, write some tests in `PracticeTests.scala`. To write the tests, you can look at the other tests in the file and copy/paste/modify them to make new tests. You can also read the documentation for the testing library, which is called [ScalaTest](http://www.scalatest.org/). Make sure your tests cover all possible inputs and outputs to `sleepIn`.
 
 After you've written tests, implement `sleepIn`. Then, re-run the tests! When implementing `sleepIn`, you might want to look at some of Scala's features such as [logical operators](https://www.tutorialspoint.com/scala/scala_logical_operators.htm).
 
