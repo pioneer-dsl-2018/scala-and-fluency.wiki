@@ -29,7 +29,7 @@ Change the body of your program to the following:
   println(s"The square of 2 is ${result}.")
 ```
 
-If you run the program, you should get an error that says `not found: value square`. That's because Scala doesn't know about the `square` function. If we want to use it, we need to `import` it, like so:
+If you run the program, you should get an error that says `not found: value square`, and IntelliJ should indicate in your code that there is an error. That's because Scala doesn't know about the `square` function. If we want to use it, we need to `import` it, like so:
 
 ```scala
 package pioneer.practice
