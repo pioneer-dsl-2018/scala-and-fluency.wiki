@@ -22,7 +22,7 @@ Here are a few comments / hints:
 Once you've finished your changes, answer the question in the `reflection.md` file, which came with your repository.
 
 ## Next steps
-You've finished with this part of the assignment. Remember to **[submit a pull request][Pulls]** and [[peer-review and answer discussion questions|Peer-review-and-discussion-questions]].
+You've finished with this part of the assignment. Remember to [submit a pull request][Pulls] and [[peer-review and answer discussion questions|Peer-review-and-discussion-questions]].
 
 ## Exploring further
 If you feel like exploring some more, here are some ideas. These things are completely optional (and not worth points); but they give you jumping-off points if you're interested in going a little deeper into the assignment:
