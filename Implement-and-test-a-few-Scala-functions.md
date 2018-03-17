@@ -1,7 +1,7 @@
 ## Overview / goals
 In this part of the assignment, we'll get used to writing and testing Scala code in IntelliJ. The goals of this part are:
    + to practice writing Scala in IntelliJ
-   + to practice reading, writing, and running ScalaTests
+   + to practice reading, writing, and running tests for our code
    + to learn about `import`s
 
 ## Code structure
