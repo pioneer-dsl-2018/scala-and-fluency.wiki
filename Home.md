@@ -1,6 +1,8 @@
 ## Assignment overview
 In this assignment, you'll get started programming in Scala. You'll also take the first step in the DSL lifecyle, by adding fluency to an image-manipulation library.
 
+**Remember to keep track of roughly how long you spend on the assignment!**
+
 Because there are several steps in this assignment, I've spilt each step into its own page. Here are the steps, with links to their pages:
   1. [[Learn a bit about Scala programming | Introduction-to-Scala]]
   1. [[Install Scala on your computer | Install-Scala-on-your-computer]]
