@@ -25,7 +25,9 @@ The code for this assignment (and for all Scala assignments) contains several fo
    - **`target`** A folder that contains generated code for this project. You won't need to modify this folder, and you shouldn't commit it to GitHub. (This folder may not show up until you run a program for the first time.)
    - **`.gitignore`** A file that describes which other files in this directory should _not_ be included in the repository. You won't need to modify this file.
    - **`build.sbt`** A file that contains Scala configuration for this project. You won't need to modify this file.
+   - **`discussion-questions.md`** A file where you'll write an estimate of how long you spent on this assignment and include your discussion questions for our next meeting.
    - **`README.md`** The repository's README file. You won't need to modify this file.
+   - **`reflection.md`** A file where you'll write some of your thoughts, at the end of the assignment.
 
 ## Make sure the code is loaded properly
 Let's double-check that your code is loaded and that IntelliJ is properly configured for Scala. We'll do so by running some tests that I've included with this project. To run the tests:
