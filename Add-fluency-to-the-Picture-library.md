@@ -6,7 +6,7 @@ In this part of the assignment, we'll modify the `Picture` library, to make it m
 ## Add fluency to the `Picture` library
 In the `pioneer.pictures` package, modify the functions in `Picture.scala` so that the operations are easier to compose. Also, modify `PictureProgram.scala` so that it uses the new functions correctly. 
 
-Here are a few comments:
+Here are a few comments / hints:
   - In your program, if you want to use the picture that comes with the code, call:
     ```scala
     resource("/image.png")
