@@ -35,6 +35,8 @@ Let's double-check that your code is loaded and that IntelliJ is properly config
    1. Inside this folder, you should see the file `PracticeTests`. Right-click on the file and select `Run 'Practice Tests'`. 
    1. IntelliJ will compile the code, which may take awhile. Once the code is compiled, IntelliJ will run the tests and display the results in the bottom pane. 
    1. If IntelliJ says that 9 tests ran and 8 tests failed, then everything is working as expected! (The failing tests are because we haven't written any code yet.) If you're not able to run the tests, post a message on [Schoology], with as much descriptive detail as you can (e.g., the steps you took, what happened, any error messages, screen shots, etc.).
+![running-tests](https://user-images.githubusercontent.com/2831333/37551783-dcc6139a-2964-11e8-9174-9cda112182c4.png)
+
 
 ## Next steps
 Now that the code is loaded in IntelliJ, you're ready to 
