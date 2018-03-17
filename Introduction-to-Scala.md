@@ -146,7 +146,9 @@ object Program extends App {
 }
 ```
 
-Now we know how to write a program and how to define and call functions. The rest of this page contains some information about a few more helpful Scala features that we'll see this week.
+This program has the same output as the previous program we wrote, but we didn't need to use a `var`. Instead, we wrote a function that takes the name as an argument and can be called multiple times with different arguments. 
+
+Now we know how to write a program and how to define and call functions. That's most of what we need to know to do this week's work! The rest of this page contains some information about a few more helpful Scala features.
 
 ## String interpolation
 
