@@ -23,7 +23,7 @@ The code for this assignment (and for all Scala assignments) contains several fo
    - **`project`** A folder that contains Scala configuration (and other files) for this project. You won't need to modify this folder, and you shouldn't commit it to GitHub. (This folder may not show up until you run a program for the first time.)
    - **`src`** The code for this project. We'll modify files in this folder, and I'll describe it in more detail later in the assignment.
    - **`target`** A folder that contains generated code for this project. You won't need to modify this folder, and you shouldn't commit it to GitHub. (This folder may not show up until you run a program for the first time.)
-   - **`.gitignore`** A file that describes which other files in this directory should _not_ be included in the repository. You won't need to modify this file.
+   - **`.gitignore`** A file that describes which other files in this directory should _not_ be included in the repository.
    - **`build.sbt`** A file that contains Scala configuration for this project. You won't need to modify this file.
    - **`discussion-questions.md`** A file where you'll write an estimate of how long you spent on this assignment and include your discussion questions for our next meeting.
    - **`README.md`** The repository's README file. You won't need to modify this file.
